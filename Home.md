@@ -4,7 +4,7 @@
 
 Welcome to the _Kawaiki Icon Theme_ wiki!
 
-This page will help you to make your desktop prettier with the _kawaiki icon theme_, soon.
+This page will help you to make your desktop prettier with the _kawaiki icon theme_.
 
 # Installing
 
