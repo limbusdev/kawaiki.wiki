@@ -1,6 +1,6 @@
 It is assumed, that you downloaded Kawaiki-Icon-Theme.tar.gz into ~/Downloads. If not please change paths accordingly.
 
-1. download Kawaiki-Icon-Theme.tar.gz
+1. Download Kawaiki-Icon-Theme.tar.gz
 2. Unpack Kawaiki-Icon-Theme.tar.gz
 3. Change into the new directory: `cd Kawaiki-Icon-Theme`
 
